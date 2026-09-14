@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="flashBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081426" />
+      <stop offset="50%" stop-color="#0a203d" />
+      <stop offset="100%" stop-color="#040b17" />
+    </linearGradient>
+    <linearGradient id="cryoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <filter id="flashGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" rx="16" fill="url(#flashBg)"/>
+  <circle cx="300" cy="180" r="180" fill="#38bdf8" opacity="0.14" filter="url(#flashGlow)"/>
+  <circle cx="600" cy="300" r="150" fill="#818cf8" opacity="0.12" filter="url(#flashGlow)"/>
+
+  <!-- Subtle grid -->
+  <path d="M0,100 H800 M0,200 H800 M0,300 H800 M0,400 H800" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+  <path d="M200,0 V500 M400,0 V500 M600,0 V500" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+
+  <!-- Browser portal preview -->
+  <g transform="translate(60, 48)">
+    <rect width="680" height="404" rx="16" fill="#08172c" stroke="#1d3557" stroke-width="1.5"/>
+
+    <!-- Top nav -->
+    <rect width="680" height="46" rx="16" fill="#0c213d"/>
+    <rect y="30" width="680" height="16" fill="#0c213d"/>
+    <circle cx="24" cy="23" r="5" fill="#ef4444"/>
+    <circle cx="40" cy="23" r="5" fill="#f59e0b"/>
+    <circle cx="56" cy="23" r="5" fill="#10b981"/>
+
+    <text x="80" y="28" fill="#ffffff" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="800" font-size="15">FlashCrayogenics</text>
+    <rect x="230" y="14" width="130" height="20" rx="10" fill="#1e3a5f"/>
+    <text x="242" y="28" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="10" font-weight="600">Verified Web Project</text>
+
+    <!-- App Inner Area -->
+    <g transform="translate(30, 68)">
+      <!-- Hero Banner inside site -->
+      <rect width="620" height="140" rx="14" fill="url(#flashBg)" stroke="#1e3a5f" stroke-width="1"/>
+      <!-- Glowing wave curve -->
+      <path d="M20,100 Q150,30 300,80 T600,50" fill="none" stroke="url(#cryoGrad)" stroke-width="3" opacity="0.8"/>
+      <circle cx="300" cy="80" r="5" fill="#38bdf8"/>
+      <circle cx="450" cy="65" r="4" fill="#818cf8"/>
+
+      <text x="30" y="44" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">WEB PLATFORM &amp; ARCHITECTURE</text>
+      <text x="30" y="74" fill="#ffffff" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="800" font-size="20">FlashCrayogenics Systems</text>
+      <text x="30" y="98" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Structured digital showcase with responsive layouts &amp; clean web engineering</text>
+
+      <!-- Three Metric / Feature blocks below -->
+      <g transform="translate(0, 160)">
+        <rect width="194" height="150" rx="12" fill="#0c203b" stroke="#1e3a5f"/>
+        <rect x="18" y="18" width="36" height="36" rx="8" fill="#0f2e54"/>
+        <path d="M28,36 L36,44 L44,28" stroke="#38bdf8" stroke-width="2" fill="none"/>
+        <text x="18" y="78" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="700" font-size="13">Responsive UI</text>
+        <text x="18" y="98" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Fluid layout built for all screen viewports with modern CSS.</text>
+        <rect x="18" y="122" width="70" height="16" rx="8" fill="#173e6b"/>
+        <text x="26" y="134" fill="#7dd3fc" font-family="monospace" font-size="9">Verified Layout</text>
+
+        <g transform="translate(213, 0)">
+          <rect width="194" height="150" rx="12" fill="#0c203b" stroke="#1e3a5f"/>
+          <rect x="18" y="18" width="36" height="36" rx="8" fill="#0f2e54"/>
+          <!-- Speed gauge -->
+          <circle cx="36" cy="36" r="10" fill="none" stroke="#818cf8" stroke-width="2"/>
+          <path d="M36,36 L42,30" stroke="#818cf8" stroke-width="2"/>
+          <text x="18" y="78" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="700" font-size="13">Performance</text>
+          <text x="18" y="98" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Lightweight asset footprint and fast rendering pipeline.</text>
+          <rect x="18" y="122" width="70" height="16" rx="8" fill="#173e6b"/>
+          <text x="26" y="134" fill="#a5b4fc" font-family="monospace" font-size="9">Optimized</text>
+        </g>
+
+        <g transform="translate(426, 0)">
+          <rect width="194" height="150" rx="12" fill="#0c203b" stroke="#1e3a5f"/>
+          <rect x="18" y="18" width="36" height="36" rx="8" fill="#0f2e54"/>
+          <!-- Code brackets -->
+          <text x="28" y="42" fill="#c084fc" font-family="monospace" font-weight="700" font-size="16">&lt;/&gt;</text>
+          <text x="18" y="78" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="700" font-size="13">Clean Codebase</text>
+          <text x="18" y="98" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Modular standards-based development and structured presentation.</text>
+          <rect x="18" y="122" width="70" height="16" rx="8" fill="#173e6b"/>
+          <text x="26" y="134" fill="#e879f9" font-family="monospace" font-size="9">Modular</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
