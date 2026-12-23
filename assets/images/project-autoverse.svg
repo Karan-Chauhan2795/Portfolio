@@ -1,144 +1,99 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
-  <defs>
-    <linearGradient id="autoBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#081026" />
-      <stop offset="50%" stop-color="#0c1938" />
-      <stop offset="100%" stop-color="#050a18" />
-    </linearGradient>
-    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#06b6d4" />
-      <stop offset="100%" stop-color="#3b82f6" />
-    </linearGradient>
-    <linearGradient id="chartGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="autoGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="15" result="blur" />
-      <feComposite in="SourceGraphic" in2="blur" operator="over" />
-    </filter>
-  </defs>
+  <rect width="800" height="500" fill="#f2f2ef"/>
 
-  <!-- Background Canvas -->
-  <rect width="800" height="500" rx="16" fill="url(#autoBg)"/>
+  <!-- Subtle drafting grid -->
+  <path d="M0,100 H800 M0,200 H800 M0,300 H800 M0,400 H800" stroke="#141413" stroke-opacity="0.04" stroke-width="1"/>
+  <path d="M200,0 V500 M400,0 V500 M600,0 V500" stroke="#141413" stroke-opacity="0.04" stroke-width="1"/>
 
-  <!-- Ambient Glow -->
-  <circle cx="200" cy="180" r="160" fill="#06b6d4" opacity="0.12" filter="url(#autoGlow)"/>
-  <circle cx="650" cy="350" r="180" fill="#3b82f6" opacity="0.14" filter="url(#autoGlow)"/>
+  <!-- App Window -->
+  <g transform="translate(46, 42)">
+    <rect width="708" height="416" fill="#ffffff" stroke="#c9c9c2" stroke-width="1.2"/>
 
-  <!-- Grid subtle -->
-  <path d="M0,125 H800 M0,250 H800 M0,375 H800" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
-  <path d="M200,0 V500 M400,0 V500 M600,0 V500" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+    <!-- Header bar -->
+    <rect width="708" height="40" fill="#fafaf9"/>
+    <line x1="0" y1="40" x2="708" y2="40" stroke="#e3e3de" stroke-width="1"/>
+    <circle cx="22" cy="20" r="4" fill="#c9c9c2"/>
+    <circle cx="36" cy="20" r="4" fill="#c9c9c2"/>
+    <circle cx="50" cy="20" r="4" fill="#c9c9c2"/>
+    <rect x="78" y="10" width="300" height="20" fill="#f2f2ef" stroke="#e3e3de"/>
+    <text x="90" y="24" fill="#474743" font-family="ui-monospace, monospace" font-size="10">autoverse.store / admin / analytics</text>
+    <rect x="582" y="10" width="108" height="20" fill="#16423c"/>
+    <text x="636" y="24" fill="#ffffff" font-family="ui-monospace, monospace" font-size="9.5" text-anchor="middle" font-weight="600">ADMIN PORTAL</text>
 
-  <!-- Browser/Dashboard Window Frame -->
-  <g transform="translate(50, 45)">
-    <!-- Window Outer Shell -->
-    <rect width="700" height="410" rx="16" fill="#0a1226" stroke="#1e293b" stroke-width="1.5"/>
+    <!-- Sidebar -->
+    <g transform="translate(0, 40)">
+      <rect width="160" height="376" fill="#fafaf9"/>
+      <line x1="160" y1="0" x2="160" y2="376" stroke="#e3e3de" stroke-width="1"/>
+      <text x="20" y="34" fill="#141413" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="15">AutoVerse</text>
+      <text x="20" y="50" fill="#666660" font-family="ui-monospace, monospace" font-size="9">SPARE PARTS SYSTEM</text>
 
-    <!-- Window Top Header Bar -->
-    <rect width="700" height="42" rx="16" fill="#0f172a"/>
-    <rect y="26" width="700" height="16" fill="#0f172a"/>
-    <circle cx="24" cy="21" r="5" fill="#ef4444"/>
-    <circle cx="40" cy="21" r="5" fill="#f59e0b"/>
-    <circle cx="56" cy="21" r="5" fill="#10b981"/>
+      <rect x="12" y="72" width="136" height="30" fill="#eaf1ef"/>
+      <rect x="12" y="72" width="3" height="30" fill="#16423c"/>
+      <text x="26" y="91" fill="#16423c" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600">Dashboard</text>
 
-    <!-- Browser Address / Title Bar -->
-    <rect x="90" y="10" width="340" height="22" rx="6" fill="#1e293b"/>
-    <text x="105" y="25" fill="#94a3b8" font-family="system-ui, monospace" font-size="11">autoverse.store/admin/analytics</text>
+      <text x="26" y="124" fill="#474743" font-family="Inter, system-ui, sans-serif" font-size="11.5">Catalog</text>
+      <text x="26" y="154" fill="#474743" font-family="Inter, system-ui, sans-serif" font-size="11.5">Inventory</text>
+      <text x="26" y="184" fill="#474743" font-family="Inter, system-ui, sans-serif" font-size="11.5">Orders &amp; Queries</text>
+      <text x="26" y="214" fill="#474743" font-family="Inter, system-ui, sans-serif" font-size="11.5">Vendors</text>
+      <text x="26" y="244" fill="#474743" font-family="Inter, system-ui, sans-serif" font-size="11.5">Customers</text>
 
-    <!-- Admin Status Pill -->
-    <rect x="560" y="10" width="115" height="22" rx="11" fill="#0369a1" fill-opacity="0.3" stroke="#0ea5e9" stroke-opacity="0.5"/>
-    <circle cx="574" cy="21" r="4" fill="#38bdf8"/>
-    <text x="585" y="25" fill="#bae6fd" font-family="system-ui, sans-serif" font-size="10" font-weight="600">Admin Portal</text>
-
-    <!-- App Inner: Sidebar -->
-    <g transform="translate(0, 42)">
-      <rect width="160" height="368" fill="#0b1329" stroke="#1e293b" stroke-width="0.5"/>
-      <!-- Brand in app -->
-      <text x="20" y="32" fill="#ffffff" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="800" font-size="15">AutoVerse</text>
-      <text x="20" y="47" fill="#64748b" font-family="system-ui, sans-serif" font-size="10">Spare Parts E-Commerce</text>
-
-      <!-- Nav Items -->
-      <rect x="12" y="65" width="136" height="32" rx="8" fill="#1e293b"/>
-      <text x="34" y="86" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Dashboard</text>
-
-      <text x="34" y="122" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Catalog</text>
-      <text x="34" y="156" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Inventory</text>
-      <text x="34" y="190" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Orders &amp; Queries</text>
-      <text x="34" y="224" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Vendors</text>
-      <text x="34" y="258" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Customers</text>
-
-      <!-- Stack tags in sidebar -->
-      <rect x="14" y="295" width="132" height="58" rx="8" fill="#0f172a" stroke="#1e293b"/>
-      <text x="22" y="312" fill="#64748b" font-family="monospace" font-size="9">STACK ARCHITECTURE</text>
-      <text x="22" y="328" fill="#38bdf8" font-family="monospace" font-size="10">React + Vite</text>
-      <text x="22" y="343" fill="#a78bfa" font-family="monospace" font-size="10">PHP API + MySQL</text>
+      <line x1="20" y1="296" x2="140" y2="296" stroke="#e3e3de"/>
+      <text x="20" y="316" fill="#666660" font-family="ui-monospace, monospace" font-size="8.5">ARCHITECTURE</text>
+      <text x="20" y="334" fill="#141413" font-family="ui-monospace, monospace" font-size="10">React + Vite</text>
+      <text x="20" y="350" fill="#16423c" font-family="ui-monospace, monospace" font-size="10">PHP API + MySQL</text>
     </g>
 
-    <!-- App Inner: Main Content -->
-    <g transform="translate(180, 58)">
-      <!-- Metric Cards -->
-      <g transform="translate(0, 0)">
-        <!-- Card 1 -->
-        <rect width="155" height="74" rx="12" fill="#0f1d3a" stroke="#1e3a8a" stroke-opacity="0.4"/>
-        <text x="14" y="22" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">TOTAL PARTS CATALOG</text>
-        <text x="14" y="50" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="800" font-size="20">14,820</text>
-        <text x="14" y="66" fill="#10b981" font-family="system-ui, sans-serif" font-size="10">+12% this month</text>
+    <!-- Main Dashboard -->
+    <g transform="translate(182, 60)">
+      <!-- KPI Row -->
+      <rect width="160" height="72" fill="#fafaf9" stroke="#e3e3de"/>
+      <text x="14" y="22" fill="#666660" font-family="ui-monospace, monospace" font-size="9">PARTS CATALOG</text>
+      <text x="14" y="48" fill="#141413" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="21">14,820</text>
+      <text x="14" y="63" fill="#16423c" font-family="ui-monospace, monospace" font-size="9">+12% MoM</text>
+
+      <g transform="translate(172, 0)">
+        <rect width="160" height="72" fill="#fafaf9" stroke="#e3e3de"/>
+        <text x="14" y="22" fill="#666660" font-family="ui-monospace, monospace" font-size="9">ACTIVE ORDERS</text>
+        <text x="14" y="48" fill="#141413" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="21">1,450</text>
+        <text x="14" y="63" fill="#474743" font-family="ui-monospace, monospace" font-size="9">Pipeline open</text>
       </g>
 
-      <g transform="translate(170, 0)">
-        <!-- Card 2 -->
-        <rect width="155" height="74" rx="12" fill="#0f1d3a" stroke="#1e3a8a" stroke-opacity="0.4"/>
-        <text x="14" y="22" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">PARTS ORDERS / REQ</text>
-        <text x="14" y="50" fill="#38bdf8" font-family="system-ui, sans-serif" font-weight="800" font-size="20">1,450</text>
-        <text x="14" y="66" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="10">Active pipeline</text>
+      <g transform="translate(344, 0)">
+        <rect width="160" height="72" fill="#fafaf9" stroke="#e3e3de"/>
+        <text x="14" y="22" fill="#666660" font-family="ui-monospace, monospace" font-size="9">SLA RESOLVED</text>
+        <text x="14" y="48" fill="#16423c" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="21">98.4%</text>
+        <text x="14" y="63" fill="#474743" font-family="ui-monospace, monospace" font-size="9">Vendor target</text>
       </g>
 
-      <g transform="translate(340, 0)">
-        <!-- Card 3 -->
-        <rect width="155" height="74" rx="12" fill="#0f1d3a" stroke="#1e3a8a" stroke-opacity="0.4"/>
-        <text x="14" y="22" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">RESOLVED QUERIES</text>
-        <text x="14" y="50" fill="#a78bfa" font-family="system-ui, sans-serif" font-weight="800" font-size="20">98.4%</text>
-        <text x="14" y="66" fill="#10b981" font-family="system-ui, sans-serif" font-size="10">Vendor SLA Met</text>
-      </g>
-
-      <!-- Chart.js Graph Area -->
+      <!-- Chart -->
       <g transform="translate(0, 90)">
-        <rect width="495" height="150" rx="12" fill="#0d1833" stroke="#1e293b"/>
-        <text x="16" y="24" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Sales &amp; Query Volume (Chart.js Integration)</text>
-        
-        <!-- Grid lines inside chart -->
-        <path d="M16,60 H480 M16,95 H480 M16,130 H480" stroke="#1e293b" stroke-width="1"/>
-
-        <!-- Area chart path -->
-        <path d="M20,130 L70,110 L120,118 L180,80 L240,95 L300,55 L360,70 L420,40 L480,60 L480,140 L20,140 Z" fill="url(#chartGrad)"/>
-        <path d="M20,130 L70,110 L120,118 L180,80 L240,95 L300,55 L360,70 L420,40 L480,60" fill="none" stroke="#06b6d4" stroke-width="2.5"/>
-
-        <!-- Sparkle dots on chart -->
-        <circle cx="180" cy="80" r="4" fill="#38bdf8"/>
-        <circle cx="300" cy="55" r="4" fill="#38bdf8"/>
-        <circle cx="420" cy="40" r="4" fill="#06b6d4"/>
+        <rect width="504" height="156" fill="#ffffff" stroke="#e3e3de"/>
+        <text x="16" y="24" fill="#141413" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600">Sales &amp; Query Volume — Chart.js</text>
+        <path d="M16,58 H488 M16,96 H488 M16,134 H488" stroke="#e3e3de" stroke-width="1"/>
+        <polygon points="20,134 86,108 152,118 218,82 284,96 350,56 416,70 484,42 484,134" fill="#16423c" fill-opacity="0.09"/>
+        <polyline points="20,134 86,108 152,118 218,82 284,96 350,56 416,70 484,42" fill="none" stroke="#16423c" stroke-width="2.2"/>
+        <circle cx="218" cy="82" r="3.5" fill="#16423c"/>
+        <circle cx="350" cy="56" r="3.5" fill="#16423c"/>
+        <circle cx="484" cy="42" r="3.5" fill="#141413"/>
       </g>
 
-      <!-- Catalog Preview Row -->
-      <g transform="translate(0, 255)">
-        <rect width="240" height="80" rx="10" fill="#0f1b36" stroke="#1e293b"/>
-        <rect x="12" y="14" width="50" height="52" rx="8" fill="#172554"/>
-        <!-- Brake disc / part icon -->
-        <circle cx="37" cy="40" r="16" fill="none" stroke="#38bdf8" stroke-width="2"/>
-        <circle cx="37" cy="40" r="6" fill="#38bdf8"/>
-        <text x="72" y="34" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Brembo Carbon Rotors</text>
-        <text x="72" y="48" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Category: Braking System</text>
-        <text x="72" y="62" fill="#38bdf8" font-family="system-ui, sans-serif" font-weight="700" font-size="11">$340.00 • In Stock</text>
+      <!-- Catalog items -->
+      <g transform="translate(0, 264)">
+        <rect width="244" height="72" fill="#fafaf9" stroke="#e3e3de"/>
+        <rect x="12" y="12" width="48" height="48" fill="#eaf1ef"/>
+        <circle cx="36" cy="36" r="14" fill="none" stroke="#16423c" stroke-width="1.8"/>
+        <circle cx="36" cy="36" r="4" fill="#16423c"/>
+        <text x="72" y="30" fill="#141413" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="11.5">Brembo Carbon Rotors</text>
+        <text x="72" y="45" fill="#666660" font-family="ui-monospace, monospace" font-size="9">Braking System</text>
+        <text x="72" y="59" fill="#16423c" font-family="ui-monospace, monospace" font-size="10" font-weight="600">$340.00 · In stock</text>
 
-        <g transform="translate(255, 0)">
-          <rect width="240" height="80" rx="10" fill="#0f1b36" stroke="#1e293b"/>
-          <rect x="12" y="14" width="50" height="52" rx="8" fill="#172554"/>
-          <!-- Spark plug / shock icon -->
-          <rect x="29" y="24" width="16" height="32" rx="4" fill="#a78bfa" opacity="0.8"/>
-          <text x="72" y="34" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Twin-Tube Coilover Kit</text>
-          <text x="72" y="48" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Category: Suspension</text>
-          <text x="72" y="62" fill="#38bdf8" font-family="system-ui, sans-serif" font-weight="700" font-size="11">$590.00 • In Stock</text>
+        <g transform="translate(260, 0)">
+          <rect width="244" height="72" fill="#fafaf9" stroke="#e3e3de"/>
+          <rect x="12" y="12" width="48" height="48" fill="#eaf1ef"/>
+          <rect x="29" y="20" width="14" height="32" fill="#16423c" opacity="0.85"/>
+          <text x="72" y="30" fill="#141413" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="11.5">Twin-Tube Coilover Kit</text>
+          <text x="72" y="45" fill="#666660" font-family="ui-monospace, monospace" font-size="9">Suspension</text>
+          <text x="72" y="59" fill="#16423c" font-family="ui-monospace, monospace" font-size="10" font-weight="600">$590.00 · In stock</text>
         </g>
       </g>
     </g>

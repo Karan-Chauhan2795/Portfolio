@@ -1,96 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
-  <defs>
-    <linearGradient id="petBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0a1826" />
-      <stop offset="50%" stop-color="#0d2433" />
-      <stop offset="100%" stop-color="#06121c" />
-    </linearGradient>
-    <linearGradient id="petAccent" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#10b981" />
-      <stop offset="100%" stop-color="#06b6d4" />
-    </linearGradient>
-    <filter id="petGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="15" result="blur" />
-      <feComposite in="SourceGraphic" in2="blur" operator="over" />
-    </filter>
-  </defs>
+  <rect width="800" height="500" fill="#f2f2ef"/>
 
-  <rect width="800" height="500" rx="16" fill="url(#petBg)"/>
-  <circle cx="220" cy="180" r="160" fill="#10b981" opacity="0.1" filter="url(#petGlow)"/>
-  <circle cx="620" cy="320" r="160" fill="#06b6d4" opacity="0.12" filter="url(#petGlow)"/>
+  <path d="M0,100 H800 M0,200 H800 M0,300 H800 M0,400 H800" stroke="#141413" stroke-opacity="0.04" stroke-width="1"/>
+  <path d="M200,0 V500 M400,0 V500 M600,0 V500" stroke="#141413" stroke-opacity="0.04" stroke-width="1"/>
 
-  <!-- Subtle grid -->
-  <path d="M0,100 H800 M0,200 H800 M0,300 H800 M0,400 H800" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
-  <path d="M200,0 V500 M400,0 V500 M600,0 V500" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+  <g transform="translate(56, 48)">
+    <rect width="688" height="404" fill="#ffffff" stroke="#c9c9c2" stroke-width="1.2"/>
 
-  <!-- App Window Preview -->
-  <g transform="translate(60, 50)">
-    <rect width="680" height="400" rx="16" fill="#091724" stroke="#1e3a4c" stroke-width="1.5"/>
+    <rect width="688" height="42" fill="#fafaf9"/>
+    <line x1="0" y1="42" x2="688" y2="42" stroke="#e3e3de"/>
+    <circle cx="22" cy="21" r="4" fill="#c9c9c2"/>
+    <circle cx="36" cy="21" r="4" fill="#c9c9c2"/>
+    <circle cx="50" cy="21" r="4" fill="#c9c9c2"/>
+    <text x="76" y="26" fill="#141413" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="14">Pet-Insta</text>
+    <text x="150" y="26" fill="#16423c" font-family="ui-monospace, monospace" font-size="10">· CEC PROJECT</text>
 
-    <!-- Header bar -->
-    <rect width="680" height="44" rx="16" fill="#0c1f30"/>
-    <rect y="28" width="680" height="16" fill="#0c1f30"/>
-    <circle cx="24" cy="22" r="5" fill="#ef4444"/>
-    <circle cx="40" cy="22" r="5" fill="#f59e0b"/>
-    <circle cx="56" cy="22" r="5" fill="#10b981"/>
+    <g transform="translate(26, 66)">
+      <!-- Feed Card -->
+      <rect width="308" height="310" fill="#fafaf9" stroke="#e3e3de"/>
+      <circle cx="28" cy="28" r="14" fill="#16423c"/>
+      <text x="28" y="32" fill="#ffffff" font-family="ui-monospace, monospace" font-size="10" font-weight="600" text-anchor="middle">LM</text>
+      <text x="52" y="25" fill="#141413" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="12">Luna &amp; Max</text>
+      <text x="52" y="39" fill="#666660" font-family="ui-monospace, monospace" font-size="9.5">COMMUNITY SHOWCASE</text>
 
-    <text x="80" y="27" fill="#ffffff" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="800" font-size="15">Pet-Insta</text>
-    <text x="156" y="27" fill="#34d399" font-family="system-ui, sans-serif" font-size="11">• CEC Project</text>
+      <rect x="16" y="56" width="276" height="184" fill="#eaf1ef" stroke="#16423c" stroke-opacity="0.2"/>
+      <circle cx="154" cy="134" r="28" fill="#16423c" fill-opacity="0.12"/>
+      <path d="M154,120 C149,120 145,125 145,132 C145,141 154,150 154,150 C154,150 163,141 163,132 C163,125 159,120 154,120 Z" fill="#16423c"/>
+      <circle cx="141" cy="120" r="4.5" fill="#16423c"/>
+      <circle cx="149" cy="112" r="4.5" fill="#16423c"/>
+      <circle cx="159" cy="112" r="4.5" fill="#16423c"/>
+      <circle cx="167" cy="120" r="4.5" fill="#16423c"/>
+      <text x="154" y="182" fill="#474743" font-family="ui-monospace, monospace" font-size="10" text-anchor="middle">PET PROFILES &amp; FEED</text>
 
-    <!-- Content Feed Columns -->
-    <g transform="translate(24, 64)">
-      <!-- Post Card 1 -->
-      <g transform="translate(0, 0)">
-        <rect width="300" height="310" rx="14" fill="#0e2336" stroke="#19374e"/>
-        <!-- User header -->
-        <circle cx="28" cy="26" r="14" fill="url(#petAccent)"/>
-        <text x="28" y="30" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="700" font-size="11" text-anchor="middle">🐾</text>
-        <text x="52" y="24" fill="#f8fafc" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Luna &amp; Max</text>
-        <text x="52" y="36" fill="#64748b" font-family="system-ui, sans-serif" font-size="10">Community Showcase</text>
+      <rect x="16" y="258" width="76" height="28" fill="#ffffff" stroke="#c9c9c2"/>
+      <text x="54" y="276" fill="#16423c" font-family="ui-monospace, monospace" font-size="10" font-weight="600" text-anchor="middle">428 likes</text>
+      <rect x="102" y="258" width="84" height="28" fill="#ffffff" stroke="#c9c9c2"/>
+      <text x="144" y="276" fill="#474743" font-family="ui-monospace, monospace" font-size="10" text-anchor="middle">64 notes</text>
 
-        <!-- Media area in card -->
-        <rect x="16" y="52" width="268" height="180" rx="10" fill="#081622"/>
-        <!-- Silhouette of pet / paw -->
-        <circle cx="150" cy="130" r="32" fill="#10b981" opacity="0.25"/>
-        <path d="M150,115 C145,115 140,120 140,128 C140,138 150,148 150,148 C150,148 160,138 160,128 C160,120 155,115 150,115 Z" fill="#34d399"/>
-        <circle cx="136" cy="115" r="5" fill="#34d399"/>
-        <circle cx="145" cy="107" r="5" fill="#34d399"/>
-        <circle cx="155" cy="107" r="5" fill="#34d399"/>
-        <circle cx="164" cy="115" r="5" fill="#34d399"/>
-        <text x="150" y="175" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">Pet Profiles &amp; Interactions</text>
+      <!-- Right Column Modules -->
+      <g transform="translate(332, 0)">
+        <rect width="304" height="96" fill="#16423c"/>
+        <text x="22" y="30" fill="#d4e4df" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1">PROJECT HIGHLIGHT</text>
+        <text x="22" y="54" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="15">CEC Web Application</text>
+        <text x="22" y="75" fill="#d4e4df" font-family="Inter, system-ui, sans-serif" font-size="11.5">Structured full-stack community platform</text>
 
-        <!-- Interaction row -->
-        <rect x="16" y="248" width="70" height="26" rx="13" fill="#14334a"/>
-        <text x="51" y="265" fill="#34d399" font-family="system-ui, sans-serif" font-size="11" font-weight="700" text-anchor="middle">♥ 428</text>
-        
-        <rect x="94" y="248" width="76" height="26" rx="13" fill="#14334a"/>
-        <text x="132" y="265" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" font-weight="700" text-anchor="middle">💬 64</text>
-      </g>
+        <g transform="translate(0, 114)">
+          <rect width="304" height="196" fill="#fafaf9" stroke="#e3e3de"/>
+          <text x="22" y="30" fill="#141413" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Core Functional Modules</text>
+          <line x1="22" y1="42" x2="282" y2="42" stroke="#e3e3de"/>
 
-      <!-- Stats / Right Side Modules -->
-      <g transform="translate(330, 0)">
-        <!-- Module 1: CEC Verification -->
-        <rect width="300" height="95" rx="14" fill="#0e2336" stroke="#19374e"/>
-        <text x="20" y="30" fill="#34d399" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">PROJECT HIGHLIGHT</text>
-        <text x="20" y="52" fill="#ffffff" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="14">CEC Web Application</text>
-        <text x="20" y="72" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Structured full-stack application development</text>
+          <rect x="22" y="58" width="260" height="34" fill="#ffffff" stroke="#e3e3de"/>
+          <text x="34" y="79" fill="#16423c" font-family="ui-monospace, monospace" font-size="10">01</text>
+          <text x="58" y="79" fill="#141413" font-family="Inter, system-ui, sans-serif" font-size="11.5">Dynamic User Profiles &amp; Feed</text>
 
-        <!-- Module 2: Community & Feed -->
-        <g transform="translate(0, 110)">
-          <rect width="300" height="198" rx="14" fill="#0e2336" stroke="#19374e"/>
-          <text x="20" y="30" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Core Functional Modules</text>
+          <rect x="22" y="102" width="260" height="34" fill="#ffffff" stroke="#e3e3de"/>
+          <text x="34" y="123" fill="#16423c" font-family="ui-monospace, monospace" font-size="10">02</text>
+          <text x="58" y="123" fill="#141413" font-family="Inter, system-ui, sans-serif" font-size="11.5">Responsive Interface Design</text>
 
-          <rect x="20" y="48" width="260" height="38" rx="8" fill="#0a1928"/>
-          <circle cx="36" cy="67" r="6" fill="#10b981"/>
-          <text x="52" y="71" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12">Dynamic User Profiles &amp; Feed</text>
-
-          <rect x="20" y="94" width="260" height="38" rx="8" fill="#0a1928"/>
-          <circle cx="36" cy="113" r="6" fill="#06b6d4"/>
-          <text x="52" y="117" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12">Responsive Interface Design</text>
-
-          <rect x="20" y="140" width="260" height="38" rx="8" fill="#0a1928"/>
-          <circle cx="36" cy="159" r="6" fill="#3b82f6"/>
-          <text x="52" y="163" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12">Database-Driven Data Display</text>
+          <rect x="22" y="146" width="260" height="34" fill="#ffffff" stroke="#e3e3de"/>
+          <text x="34" y="167" fill="#16423c" font-family="ui-monospace, monospace" font-size="10">03</text>
+          <text x="58" y="167" fill="#141413" font-family="Inter, system-ui, sans-serif" font-size="11.5">Database-Driven Data Display</text>
         </g>
       </g>
     </g>
