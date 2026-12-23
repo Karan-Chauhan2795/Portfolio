@@ -1,59 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
-  <rect width="800" height="500" fill="#f2f2ef"/>
+  <rect width="800" height="500" fill="#eeede8"/>
 
-  <path d="M0,100 H800 M0,200 H800 M0,300 H800 M0,400 H800" stroke="#141413" stroke-opacity="0.04" stroke-width="1"/>
-  <path d="M200,0 V500 M400,0 V500 M600,0 V500" stroke="#141413" stroke-opacity="0.04" stroke-width="1"/>
+  <path d="M0,100 H800 M0,200 H800 M0,300 H800 M0,400 H800" stroke="#141414" stroke-opacity="0.04" stroke-width="1"/>
+  <path d="M200,0 V500 M400,0 V500 M600,0 V500" stroke="#141414" stroke-opacity="0.04" stroke-width="1"/>
 
   <g transform="translate(56, 48)">
-    <rect width="688" height="404" fill="#ffffff" stroke="#c9c9c2" stroke-width="1.2"/>
+    <rect width="688" height="404" fill="#ffffff" stroke="#b9b6ae" stroke-width="1.2"/>
 
-    <rect width="688" height="42" fill="#fafaf9"/>
-    <line x1="0" y1="42" x2="688" y2="42" stroke="#e3e3de"/>
-    <circle cx="22" cy="21" r="4" fill="#c9c9c2"/>
-    <circle cx="36" cy="21" r="4" fill="#c9c9c2"/>
-    <circle cx="50" cy="21" r="4" fill="#c9c9c2"/>
-    <text x="76" y="26" fill="#141413" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="14">FlashCrayogenics</text>
-    <rect x="218" y="12" width="128" height="19" fill="#eaf1ef"/>
-    <text x="282" y="25" fill="#16423c" font-family="ui-monospace, monospace" font-size="9" font-weight="600" text-anchor="middle">WEB ENGINEERING</text>
+    <rect width="688" height="42" fill="#f7f6f2"/>
+    <line x1="0" y1="42" x2="688" y2="42" stroke="#d9d7d0"/>
+    <circle cx="22" cy="21" r="4" fill="#b9b6ae"/>
+    <circle cx="36" cy="21" r="4" fill="#b9b6ae"/>
+    <circle cx="50" cy="21" r="4" fill="#b9b6ae"/>
+    <text x="76" y="26" fill="#141414" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="14">FlashCrayogenics</text>
+    <rect x="218" y="12" width="128" height="19" fill="#f6ebe8"/>
+    <text x="282" y="25" fill="#d9381e" font-family="ui-monospace, monospace" font-size="9" font-weight="600" text-anchor="middle">WEB ENGINEERING</text>
 
     <g transform="translate(30, 68)">
       <!-- Hero frame -->
-      <rect width="628" height="142" fill="#fafaf9" stroke="#e3e3de"/>
-      <path d="M24,116 Q160,40 314,88 T604,54" fill="none" stroke="#16423c" stroke-width="2"/>
-      <circle cx="314" cy="88" r="4" fill="#16423c"/>
-      <circle cx="460" cy="68" r="4" fill="#141413"/>
+      <rect width="628" height="142" fill="#f7f6f2" stroke="#d9d7d0"/>
+      <path d="M24,126 Q180,104 340,122 T604,108" fill="none" stroke="#d9381e" stroke-width="2" stroke-opacity="0.7"/>
+      <circle cx="340" cy="122" r="3.5" fill="#d9381e"/>
+      <circle cx="480" cy="112" r="3.5" fill="#141414"/>
 
-      <text x="28" y="42" fill="#16423c" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600" letter-spacing="1">WEB PLATFORM &amp; ARCHITECTURE</text>
-      <text x="28" y="72" fill="#141413" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="22">FlashCrayogenics Systems</text>
-      <text x="28" y="96" fill="#474743" font-family="Inter, system-ui, sans-serif" font-size="12">Structured digital presence with responsive layout and lightweight frontend</text>
+      <text x="28" y="38" fill="#d9381e" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600" letter-spacing="1">WEB PLATFORM &amp; ARCHITECTURE</text>
+      <text x="28" y="68" fill="#141414" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="22">FlashCrayogenics Systems</text>
+      <text x="28" y="92" fill="#4a4a46" font-family="Inter, system-ui, sans-serif" font-size="12">Structured digital presence with responsive layout and lightweight frontend</text>
 
       <!-- 3 pillars -->
       <g transform="translate(0, 164)">
-        <rect width="198" height="144" fill="#ffffff" stroke="#e3e3de"/>
-        <line x1="0" y1="0" x2="198" y2="0" stroke="#141413" stroke-width="2"/>
-        <text x="18" y="30" fill="#16423c" font-family="ui-monospace, monospace" font-size="10" font-weight="600">01</text>
-        <text x="18" y="56" fill="#141413" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="13.5">Responsive UI</text>
-        <text x="18" y="78" fill="#474743" font-family="Inter, system-ui, sans-serif" font-size="11">Fluid layout built across</text>
-        <text x="18" y="94" fill="#474743" font-family="Inter, system-ui, sans-serif" font-size="11">mobile &amp; desktop viewports.</text>
+        <rect width="198" height="144" fill="#ffffff" stroke="#d9d7d0"/>
+        <line x1="0" y1="0" x2="198" y2="0" stroke="#141414" stroke-width="2"/>
+        <text x="18" y="30" fill="#d9381e" font-family="ui-monospace, monospace" font-size="10" font-weight="600">01</text>
+        <text x="18" y="56" fill="#141414" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="13.5">Responsive UI</text>
+        <text x="18" y="78" fill="#4a4a46" font-family="Inter, system-ui, sans-serif" font-size="11">Fluid layout built across</text>
+        <text x="18" y="94" fill="#4a4a46" font-family="Inter, system-ui, sans-serif" font-size="11">mobile &amp; desktop viewports.</text>
         <text x="18" y="124" fill="#666660" font-family="ui-monospace, monospace" font-size="9">VERIFIED LAYOUT</text>
 
         <g transform="translate(215, 0)">
-          <rect width="198" height="144" fill="#ffffff" stroke="#e3e3de"/>
-          <line x1="0" y1="0" x2="198" y2="0" stroke="#141413" stroke-width="2"/>
-          <text x="18" y="30" fill="#16423c" font-family="ui-monospace, monospace" font-size="10" font-weight="600">02</text>
-          <text x="18" y="56" fill="#141413" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="13.5">Performance</text>
-          <text x="18" y="78" fill="#474743" font-family="Inter, system-ui, sans-serif" font-size="11">Minimal asset footprint</text>
-          <text x="18" y="94" fill="#474743" font-family="Inter, system-ui, sans-serif" font-size="11">and fast rendering pipeline.</text>
+          <rect width="198" height="144" fill="#ffffff" stroke="#d9d7d0"/>
+          <line x1="0" y1="0" x2="198" y2="0" stroke="#141414" stroke-width="2"/>
+          <text x="18" y="30" fill="#d9381e" font-family="ui-monospace, monospace" font-size="10" font-weight="600">02</text>
+          <text x="18" y="56" fill="#141414" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="13.5">Performance</text>
+          <text x="18" y="78" fill="#4a4a46" font-family="Inter, system-ui, sans-serif" font-size="11">Minimal asset footprint</text>
+          <text x="18" y="94" fill="#4a4a46" font-family="Inter, system-ui, sans-serif" font-size="11">and fast rendering pipeline.</text>
           <text x="18" y="124" fill="#666660" font-family="ui-monospace, monospace" font-size="9">OPTIMIZED</text>
         </g>
 
         <g transform="translate(430, 0)">
-          <rect width="198" height="144" fill="#ffffff" stroke="#e3e3de"/>
-          <line x1="0" y1="0" x2="198" y2="0" stroke="#141413" stroke-width="2"/>
-          <text x="18" y="30" fill="#16423c" font-family="ui-monospace, monospace" font-size="10" font-weight="600">03</text>
-          <text x="18" y="56" fill="#141413" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="13.5">Clean Codebase</text>
-          <text x="18" y="78" fill="#474743" font-family="Inter, system-ui, sans-serif" font-size="11">Modular standards-based</text>
-          <text x="18" y="94" fill="#474743" font-family="Inter, system-ui, sans-serif" font-size="11">markup and styling.</text>
+          <rect width="198" height="144" fill="#ffffff" stroke="#d9d7d0"/>
+          <line x1="0" y1="0" x2="198" y2="0" stroke="#141414" stroke-width="2"/>
+          <text x="18" y="30" fill="#d9381e" font-family="ui-monospace, monospace" font-size="10" font-weight="600">03</text>
+          <text x="18" y="56" fill="#141414" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="13.5">Clean Codebase</text>
+          <text x="18" y="78" fill="#4a4a46" font-family="Inter, system-ui, sans-serif" font-size="11">Modular standards-based</text>
+          <text x="18" y="94" fill="#4a4a46" font-family="Inter, system-ui, sans-serif" font-size="11">markup and styling.</text>
           <text x="18" y="124" fill="#666660" font-family="ui-monospace, monospace" font-size="9">MODULAR</text>
         </g>
       </g>

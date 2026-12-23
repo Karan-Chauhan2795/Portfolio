@@ -13,7 +13,7 @@
     content="Karan Chauhan, Full-Stack Developer, Web Developer, React, Node.js, PHP, MySQL, Flutter, Portfolio, Software Engineer">
   <meta name="author" content="Karan Chauhan">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#fafaf9">
+  <meta name="theme-color" content="#f7f6f2">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://karan-chauhan2795.github.io/Portfolio/">
@@ -38,6 +38,7 @@
 
   <!-- Top Navigation Bar -->
   <header class="site-header" id="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
     <div class="container header-inner">
       <a href="#top" class="wordmark" aria-label="Karan Chauhan — Home">
         <span class="wordmark-mark" aria-hidden="true">KC</span>
@@ -88,7 +89,7 @@
             <span class="availability-dot" aria-hidden="true"></span>
             Available for full-time roles
           </span>
-          <span class="hero-location mono">Ahmedabad, Gujarat, India</span>
+          <span class="hero-location mono">Ahmedabad, IN <span class="meta-sep" aria-hidden="true">·</span> <span id="local-time">IST</span></span>
         </div>
 
         <div class="hero-grid">
@@ -153,6 +154,18 @@
               <a href="https://www.linkedin.com/in/karan-chauhan" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
               <a href="mailto:chauhankaran2795@gmail.com">Email ↗</a>
             </div>
+
+            <a href="#work" class="scroll-stamp" aria-label="Scroll to selected work">
+              <svg viewBox="0 0 100 100" class="scroll-stamp-ring" aria-hidden="true">
+                <defs>
+                  <path id="stampCircle" d="M 50,50 m -38,0 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0" />
+                </defs>
+                <text font-family="JetBrains Mono, monospace" font-size="8.6" letter-spacing="2.4" fill="currentColor">
+                  <textPath href="#stampCircle">SCROLL TO EXPLORE · SELECTED WORK · </textPath>
+                </text>
+              </svg>
+              <span class="scroll-stamp-arrow" aria-hidden="true">↓</span>
+            </a>
           </aside>
         </div>
 
@@ -178,22 +191,71 @@
       </div>
     </section>
 
+    <!-- Swiss Technical Ticker -->
+    <div class="ticker-band" aria-hidden="true">
+      <div class="ticker-track mono">
+        <span>REACT.JS</span><span class="ticker-dot">◆</span>
+        <span>NODE.JS</span><span class="ticker-dot">◆</span>
+        <span>EXPRESS.JS</span><span class="ticker-dot">◆</span>
+        <span>PHP</span><span class="ticker-dot">◆</span>
+        <span>MYSQL</span><span class="ticker-dot">◆</span>
+        <span>FLUTTER</span><span class="ticker-dot">◆</span>
+        <span>DART</span><span class="ticker-dot">◆</span>
+        <span>FIREBASE</span><span class="ticker-dot">◆</span>
+        <span>SUPABASE</span><span class="ticker-dot">◆</span>
+        <span>REST APIS</span><span class="ticker-dot">◆</span>
+        <span>CHART.JS</span><span class="ticker-dot">◆</span>
+        <span>REACT.JS</span><span class="ticker-dot">◆</span>
+        <span>NODE.JS</span><span class="ticker-dot">◆</span>
+        <span>EXPRESS.JS</span><span class="ticker-dot">◆</span>
+        <span>PHP</span><span class="ticker-dot">◆</span>
+        <span>MYSQL</span><span class="ticker-dot">◆</span>
+        <span>FLUTTER</span><span class="ticker-dot">◆</span>
+        <span>DART</span><span class="ticker-dot">◆</span>
+        <span>FIREBASE</span><span class="ticker-dot">◆</span>
+        <span>SUPABASE</span><span class="ticker-dot">◆</span>
+        <span>REST APIS</span><span class="ticker-dot">◆</span>
+        <span>CHART.JS</span><span class="ticker-dot">◆</span>
+      </div>
+    </div>
+
     <!-- Selected Work Section -->
     <section class="section" id="work">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="section-num mono">01 / Selected Work</span>
-          <h2 class="section-title">Featured <em>projects</em></h2>
-          <p class="section-desc">
-            Production-oriented web platforms and mobile applications engineered with structured APIs, relational and
-            cloud databases, and responsive interfaces.
-          </p>
+        <div class="section-head section-head--row reveal">
+          <div>
+            <span class="section-num mono">01 / Selected Work</span>
+            <h2 class="section-title">Featured <em>projects</em></h2>
+            <p class="section-desc">
+              Production-oriented web platforms and mobile applications engineered with structured APIs, relational and
+              cloud databases, and responsive interfaces.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-filter="all">
+              All <span class="mono">04</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="fullstack">
+              Full-Stack <span class="mono">02</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="mobile">
+              Mobile <span class="mono">01</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="web">
+              Web <span class="mono">01</span>
+            </button>
+          </div>
         </div>
 
-        <div class="case-studies">
+        <div class="case-studies" id="case-studies">
           <!-- 01 AutoVerse -->
-          <article class="case-row reveal" id="project-autoverse">
+          <article class="case-row reveal" id="project-autoverse" data-category="fullstack">
             <div class="case-media">
+              <div class="media-caption mono">
+                <span>01 / AUTOVERSE</span>
+                <span class="badge-outline">FULL-STACK</span>
+              </div>
               <a href="https://github.com/KronVault/AutoVerse" target="_blank" rel="noopener noreferrer"
                 class="media-frame" aria-label="Open AutoVerse on GitHub">
                 <img src="./assets/images/project-autoverse.svg"
@@ -231,15 +293,22 @@
               <div class="case-links">
                 <a href="https://github.com/KronVault/AutoVerse" target="_blank" rel="noopener noreferrer"
                   class="text-link-primary">
-                  View repository on GitHub <span aria-hidden="true">↗</span>
+                  View repository on GitHub <span class="link-arrow" aria-hidden="true">↗</span>
                 </a>
+                <button type="button" class="text-link-secondary" data-project-detail="autoverse">
+                  Architecture overview <span aria-hidden="true">→</span>
+                </button>
               </div>
             </div>
           </article>
 
           <!-- 02 Aura Attire -->
-          <article class="case-row case-row--reverse reveal" id="project-aura">
+          <article class="case-row case-row--reverse reveal" id="project-aura" data-category="mobile">
             <div class="case-media">
+              <div class="media-caption mono">
+                <span>02 / AURA ATTIRE</span>
+                <span class="badge-outline">MOBILE</span>
+              </div>
               <a href="https://github.com/KronVault/AuraAttire" target="_blank" rel="noopener noreferrer"
                 class="media-frame" aria-label="Open Aura Attire on GitHub">
                 <img src="./assets/images/project-aura-attire.svg"
@@ -276,15 +345,22 @@
               <div class="case-links">
                 <a href="https://github.com/KronVault/AuraAttire" target="_blank" rel="noopener noreferrer"
                   class="text-link-primary">
-                  View repository on GitHub <span aria-hidden="true">↗</span>
+                  View repository on GitHub <span class="link-arrow" aria-hidden="true">↗</span>
                 </a>
+                <button type="button" class="text-link-secondary" data-project-detail="aura">
+                  Architecture overview <span aria-hidden="true">→</span>
+                </button>
               </div>
             </div>
           </article>
 
           <!-- 03 Pet-Insta -->
-          <article class="case-row reveal" id="project-pet-insta">
+          <article class="case-row reveal" id="project-pet-insta" data-category="fullstack">
             <div class="case-media">
+              <div class="media-caption mono">
+                <span>03 / PET-INSTA</span>
+                <span class="badge-outline">CEC</span>
+              </div>
               <a href="https://github.com/KronVault/Pet-Insta" target="_blank" rel="noopener noreferrer"
                 class="media-frame" aria-label="Open Pet-Insta on GitHub">
                 <img src="./assets/images/project-pet-insta.svg"
@@ -319,15 +395,22 @@
               <div class="case-links">
                 <a href="https://github.com/KronVault/Pet-Insta" target="_blank" rel="noopener noreferrer"
                   class="text-link-primary">
-                  View repository on GitHub <span aria-hidden="true">↗</span>
+                  View repository on GitHub <span class="link-arrow" aria-hidden="true">↗</span>
                 </a>
+                <button type="button" class="text-link-secondary" data-project-detail="petinsta">
+                  Architecture overview <span aria-hidden="true">→</span>
+                </button>
               </div>
             </div>
           </article>
 
           <!-- 04 FlashCrayogenics -->
-          <article class="case-row case-row--reverse reveal" id="project-flash">
+          <article class="case-row case-row--reverse reveal" id="project-flash" data-category="web">
             <div class="case-media">
+              <div class="media-caption mono">
+                <span>04 / FLASHCRAYOGENICS</span>
+                <span class="badge-outline">WEB</span>
+              </div>
               <a href="https://github.com/Karan-Chauhan2795/Flashcryogenics" target="_blank" rel="noopener noreferrer"
                 class="media-frame" aria-label="Open FlashCrayogenics on GitHub">
                 <img src="./assets/images/project-flash-crayogenics.svg"
@@ -362,8 +445,11 @@
               <div class="case-links">
                 <a href="https://github.com/Karan-Chauhan2795/Flashcryogenics" target="_blank" rel="noopener noreferrer"
                   class="text-link-primary">
-                  View repository on GitHub <span aria-hidden="true">↗</span>
+                  View repository on GitHub <span class="link-arrow" aria-hidden="true">↗</span>
                 </a>
+                <button type="button" class="text-link-secondary" data-project-detail="flash">
+                  Architecture overview <span aria-hidden="true">→</span>
+                </button>
               </div>
             </div>
           </article>
@@ -693,18 +779,49 @@
     </section>
   </main>
 
+  <!-- Project Detail Dialog -->
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <span class="mono dialog-kicker" id="dialog-kicker">01 / Full-Stack Platform</span>
+      <button type="button" class="dialog-close" id="dialog-close" aria-label="Close dialog">×</button>
+    </div>
+    <div class="dialog-body">
+      <h3 class="dialog-title" id="dialog-title">Project Title</h3>
+      <p class="dialog-subtitle" id="dialog-subtitle"></p>
+      <div class="dialog-media">
+        <img id="dialog-image" src="" alt="">
+      </div>
+      <p class="dialog-summary" id="dialog-summary"></p>
+      <ul class="case-points dialog-points" id="dialog-points"></ul>
+      <div class="case-tags mono" id="dialog-tags"></div>
+    </div>
+    <div class="dialog-footer">
+      <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-solid" id="dialog-github-link">
+        <span>Open on GitHub</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+      <button type="button" class="btn btn-outline" id="dialog-dismiss">Close</button>
+    </div>
+  </dialog>
+
   <!-- Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-left">
-        <span class="footer-copy">&copy; <span id="current-year">2026</span> Karan Chauhan.</span>
-        <span class="footer-sub mono">Full-Stack Web &amp; Mobile Developer</span>
+    <div class="container">
+      <div class="footer-statement">
+        <span class="mono footer-eyebrow">Available for opportunities</span>
+        <a href="mailto:chauhankaran2795@gmail.com" class="footer-email">chauhankaran2795@gmail.com <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="footer-links">
-        <a href="https://github.com/Karan-Chauhan2795" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://github.com/Karan-Chauhan2795/Portfolio" target="_blank" rel="noopener noreferrer">Source</a>
-        <a href="https://www.linkedin.com/in/karan-chauhan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="#top" id="back-to-top" class="back-top mono">Top ↑</a>
+      <div class="footer-inner">
+        <div class="footer-left">
+          <span class="footer-copy">&copy; <span id="current-year">2026</span> Karan Chauhan.</span>
+          <span class="footer-sub mono">Full-Stack Web &amp; Mobile Developer</span>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/Karan-Chauhan2795" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://github.com/Karan-Chauhan2795/Portfolio" target="_blank" rel="noopener noreferrer">Source</a>
+          <a href="https://www.linkedin.com/in/karan-chauhan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="#top" id="back-to-top" class="back-top mono">Top ↑</a>
+        </div>
       </div>
     </div>
   </footer>
